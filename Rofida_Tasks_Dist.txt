@@ -1,0 +1,15 @@
+Ezz Muharram => - Documentation 
+                - Presentaion 
+                - 1) Defining goal
+                - 2) Data collection 
+                - 3) Data cleaning 
+
+Omar  => - 4) EDA
+	 - 5) Data transformation / Feature engineering
+         
+Zooma => - 6) Statistical analysis
+	 - 7) Data visualization & Reproting
+
+Keemo => - 8) Modeling & Prediction 
+
+Zyad => - 9) Interpretation, Insights & Decision-Making
